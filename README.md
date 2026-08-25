@@ -19,6 +19,14 @@ The queue supports:
 - Delete an item
 - Check whether the queue is empty
 
+## Real‑World Use Cases
+
+Priority queues are widely used in scenarios where tasks or resources must be processed based on importance:
+- Task Scheduling: Execute higher‑priority jobs first in operating systems or workflow managers.  
+- Job Queues: Manage background tasks in web applications (e.g., sending emails, processing uploads).  
+- Resource Allocation: Assign limited resources (like CPU time or bandwidth) to the most critical tasks.  
+- Networking: Prioritize packets in routers for quality of service.
+
 ## Project Structure
 
 ```text
